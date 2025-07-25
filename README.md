@@ -13,11 +13,11 @@ We were tasked with implementing the following:
     * *Store(K key, V value)*: Inserts/updates an object by key, applying the LRU policy when full.
 
 ## Architecture
-Our [Cache](src\CacheImpl.java) saves the data inside an **array** for fast access, while double linking them in the form of a [list node](src\Node.java) to maintain access order. It also keeps track of the most and least recently used data for quicker access. In order to find the data, our final implementation ended up using **hash** with the help of [Seperate Chaining](src\SeparateChainingV1.java), which was used to keep the index of the data in our Cache.
+Our [Cache](src/CacheImpl.java) saves the data inside an **array** for fast access, while double linking them in the form of a [list node](src/Node.java) to maintain access order. It also keeps track of the most and least recently used data for quicker access. In order to find the data, our final implementation ended up using **hash** with the help of [Seperate Chaining](src/SeparateChainingV1.java), which was used to keep the index of the data in our Cache.
 
 
 ## Statistics
-We created a [test file](TestCacheSpeed.java) in order to find the most efficient implementation in regards to speed, using the data and requests from [datasets](datasets). At first, we looked to find out the most efficient way to point to every object we had. We learned there were minimal differences between the different ways we could point to our data in our [list node](src\Node.java) and [Seperate Chaining](src\SeparateChainingV1.java).
+We created a [test file](TestCacheSpeed.java) in order to find the most efficient implementation in regards to speed, using the data and requests from [datasets](datasets). At first, we looked to find out the most efficient way to point to every object we had. We learned there were minimal differences between the different ways we could point to our data in our [list node](src/Node.java) and [Seperate Chaining](src/SeparateChainingV1.java).
 
 <img src="statistics\Node-hashmap-types.jpg"/>
 
@@ -26,7 +26,7 @@ Next, we looked into the best way to keep track of our data in our Cache using h
 
 <img src="statistics\hashmap-types.jpg"/>
 
-Finally, we tested different sizes of our [Seperate Chaining](src\SeparateChainingV1.java), relative to the size of the Cache. Since we were targeting the fastest implementation, using a 2*N size, we were able to beat *in terms of speed* even the hashmap of Java Collections Framework.
+Finally, we tested different sizes of our [Seperate Chaining](src/SeparateChainingV1.java), relative to the size of the Cache. Since we were targeting the fastest implementation, using a 2*N size, we were able to beat *in terms of speed* even the hashmap of Java Collections Framework.
 
 <img src="statistics\Size-speed.jpg"/>
 
