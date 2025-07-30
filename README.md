@@ -36,3 +36,6 @@ Finally, we tested different sizes of our [Seperate Chaining](src/SeparateChaini
 <a href="https://github.com/Morthlog/Data-Structures4/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=Morthlog/Data-Structures4"/>
 </a>
+
+- [Babis Drosatos](https://github.com/BabisDros)
+- [Iosif Petroulakis](https://github.com/Morthlog)
